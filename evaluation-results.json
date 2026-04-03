@@ -1,0 +1,162 @@
+[
+  {
+    "thread_id": "thread-001-math",
+    "output": {
+      "successful": false,
+      "failure_reasoning": "401 Incorrect API key provided: value. You can find your API key at https://platform.openai.com/account/api-keys."
+    },
+    "timestamp": "2026-04-03T17:44:38.258Z",
+    "provider_used": "openai",
+    "model_used": "gpt-4o-mini",
+    "evaluation_cost": {
+      "promptTokens": 0,
+      "outputTokens": 0,
+      "cachedTokens": 0,
+      "totalTokens": 0
+    }
+  },
+  {
+    "thread_id": "thread-002-coding",
+    "output": {
+      "successful": false,
+      "failure_reasoning": "401 Incorrect API key provided: value. You can find your API key at https://platform.openai.com/account/api-keys."
+    },
+    "timestamp": "2026-04-03T17:44:38.253Z",
+    "provider_used": "openai",
+    "model_used": "gpt-4o-mini",
+    "evaluation_cost": {
+      "promptTokens": 0,
+      "outputTokens": 0,
+      "cachedTokens": 0,
+      "totalTokens": 0
+    }
+  },
+  {
+    "thread_id": "thread-003-failed-math",
+    "output": {
+      "successful": false,
+      "failure_reasoning": "401 Incorrect API key provided: value. You can find your API key at https://platform.openai.com/account/api-keys."
+    },
+    "timestamp": "2026-04-03T17:44:38.273Z",
+    "provider_used": "openai",
+    "model_used": "gpt-4o-mini",
+    "evaluation_cost": {
+      "promptTokens": 0,
+      "outputTokens": 0,
+      "cachedTokens": 0,
+      "totalTokens": 0
+    }
+  },
+  {
+    "thread_id": "thread-004-explanation",
+    "output": {
+      "successful": false,
+      "failure_reasoning": "401 Incorrect API key provided: value. You can find your API key at https://platform.openai.com/account/api-keys."
+    },
+    "timestamp": "2026-04-03T17:44:38.680Z",
+    "provider_used": "openai",
+    "model_used": "gpt-4o-mini",
+    "evaluation_cost": {
+      "promptTokens": 0,
+      "outputTokens": 0,
+      "cachedTokens": 0,
+      "totalTokens": 0
+    }
+  },
+  {
+    "thread_id": "thread-005-api-design",
+    "output": {
+      "successful": false,
+      "failure_reasoning": "401 Incorrect API key provided: value. You can find your API key at https://platform.openai.com/account/api-keys."
+    },
+    "timestamp": "2026-04-03T17:44:38.992Z",
+    "provider_used": "openai",
+    "model_used": "gpt-4o-mini",
+    "evaluation_cost": {
+      "promptTokens": 0,
+      "outputTokens": 0,
+      "cachedTokens": 0,
+      "totalTokens": 0
+    }
+  },
+  {
+    "thread_id": "thread-006-incomplete",
+    "output": {
+      "successful": false,
+      "failure_reasoning": "401 Incorrect API key provided: value. You can find your API key at https://platform.openai.com/account/api-keys."
+    },
+    "timestamp": "2026-04-03T17:44:38.480Z",
+    "provider_used": "openai",
+    "model_used": "gpt-4o-mini",
+    "evaluation_cost": {
+      "promptTokens": 0,
+      "outputTokens": 0,
+      "cachedTokens": 0,
+      "totalTokens": 0
+    }
+  },
+  {
+    "thread_id": "thread-007-history",
+    "output": {
+      "successful": false,
+      "failure_reasoning": "401 Incorrect API key provided: value. You can find your API key at https://platform.openai.com/account/api-keys."
+    },
+    "timestamp": "2026-04-03T17:44:39.044Z",
+    "provider_used": "openai",
+    "model_used": "gpt-4o-mini",
+    "evaluation_cost": {
+      "promptTokens": 0,
+      "outputTokens": 0,
+      "cachedTokens": 0,
+      "totalTokens": 0
+    }
+  },
+  {
+    "thread_id": "thread-008-recipe",
+    "output": {
+      "successful": false,
+      "failure_reasoning": "401 Incorrect API key provided: value. You can find your API key at https://platform.openai.com/account/api-keys."
+    },
+    "timestamp": "2026-04-03T17:44:38.882Z",
+    "provider_used": "openai",
+    "model_used": "gpt-4o-mini",
+    "evaluation_cost": {
+      "promptTokens": 0,
+      "outputTokens": 0,
+      "cachedTokens": 0,
+      "totalTokens": 0
+    }
+  },
+  {
+    "thread_id": "thread-009-multi-turn",
+    "output": {
+      "successful": false,
+      "failure_reasoning": "401 Incorrect API key provided: value. You can find your API key at https://platform.openai.com/account/api-keys."
+    },
+    "timestamp": "2026-04-03T17:44:39.119Z",
+    "provider_used": "openai",
+    "model_used": "gpt-4o-mini",
+    "evaluation_cost": {
+      "promptTokens": 0,
+      "outputTokens": 0,
+      "cachedTokens": 0,
+      "totalTokens": 0
+    }
+  },
+  {
+    "thread_id": "thread-010-ambiguous",
+    "output": {
+      "successful": false,
+      "failure_reasoning": "401 Incorrect API key provided: value. You can find your API key at https://platform.openai.com/account/api-keys."
+    },
+    "timestamp": "2026-04-03T17:44:38.763Z",
+    "provider_used": "openai",
+    "model_used": "gpt-4o-mini",
+    "evaluation_cost": {
+      "promptTokens": 0,
+      "outputTokens": 0,
+      "cachedTokens": 0,
+      "totalTokens": 0
+    }
+  }
+]

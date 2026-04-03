@@ -1,0 +1,59 @@
+{
+  "name": "llm-evaluator",
+  "version": "0.0.0",
+  "description": "A tool for evaluating LLM outputs",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "build:cjs": "tsc --module commonjs --outDir dist --declaration false && echo '// CommonJS' > dist/index.cjs && cat dist/index.js >> dist/index.cjs",
+    "type-check": "tsc --noEmit",
+    "lint": "eslint src --max-warnings 0",
+    "prepublishOnly": "npm run build && npm run type-check",
+    "sample": "tsc && node dist/test-evaluate"
+  },
+  "keywords": [
+    "llm",
+    "evaluation",
+    "metrics",
+    "ai"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "bugs": {
+    "url": ""
+  },
+  "homepage": "",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "eslint": "^8.0.0",
+    "typescript": "^5.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.0",
+    "openai": "^6.33.0"
+  }
+}

@@ -1,0 +1,14 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.env
+.env.local
+.DS_Store
+*.log
+npm-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.turbo/
+.cache/
+coverage/
+package-lock.json

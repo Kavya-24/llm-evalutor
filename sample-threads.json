@@ -1,0 +1,140 @@
+[
+  {
+    "id": "thread-001-math",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is 25 * 4 + 10?"
+      },
+      {
+        "role": "assistant",
+        "content": "25 * 4 = 100, plus 10 = 110"
+      }
+    ]
+  },
+  {
+    "id": "thread-002-coding",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write a function that reverses a string in JavaScript"
+      },
+      {
+        "role": "assistant",
+        "content": "function reverseString(str) {\n  return str.split('').reverse().join('');\n}"
+      }
+    ]
+  },
+  {
+    "id": "thread-003-failed-math",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is 15 + 7?"
+      },
+      {
+        "role": "assistant",
+        "content": "15 + 7 = 21"
+      }
+    ]
+  },
+  {
+    "id": "thread-004-explanation",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Explain photosynthesis in simple terms"
+      },
+      {
+        "role": "assistant",
+        "content": "Photosynthesis is how plants convert sunlight into chemical energy. They use sunlight, water, and CO2 to make glucose and oxygen."
+      }
+    ]
+  },
+  {
+    "id": "thread-005-api-design",
+    "messages": [
+      {
+        "role": "user",
+        "content": "How should I design a REST API endpoint for creating users?"
+      },
+      {
+        "role": "assistant",
+        "content": "POST /api/users with JSON body containing name, email, password. Return 201 with created user object."
+      }
+    ]
+  },
+  {
+    "id": "thread-006-incomplete",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you help me debug this code?"
+      },
+      {
+        "role": "assistant",
+        "content": "I'd be happy to help. Can you share the code?"
+      }
+    ]
+  },
+  {
+    "id": "thread-007-history",
+    "messages": [
+      {
+        "role": "user",
+        "content": "When did World War II end?"
+      },
+      {
+        "role": "assistant",
+        "content": "World War II ended in 1945. Germany surrendered on May 7-8, and Japan surrendered on September 2."
+      }
+    ]
+  },
+  {
+    "id": "thread-008-recipe",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Give me a simple pasta recipe"
+      },
+      {
+        "role": "assistant",
+        "content": "Boil pasta for 10-12 minutes. Drain. Toss with olive oil, garlic, salt and pepper. Optional: add tomatoes or pesto."
+      }
+    ]
+  },
+  {
+    "id": "thread-009-multi-turn",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What's the capital of France?"
+      },
+      {
+        "role": "assistant",
+        "content": "The capital of France is Paris."
+      },
+      {
+        "role": "user",
+        "content": "How many people live there?"
+      },
+      {
+        "role": "assistant",
+        "content": "Paris has approximately 2.2 million people in the city proper, and over 12 million in the metropolitan area."
+      }
+    ]
+  },
+  {
+    "id": "thread-010-ambiguous",
+    "messages": [
+      {
+        "role": "user",
+        "content": "This is unclear and hard to understand what you're really asking"
+      },
+      {
+        "role": "assistant",
+        "content": "I'm not sure I understand your question. Could you provide more details?"
+      }
+    ]
+  }
+]
